@@ -361,7 +361,7 @@ import threading
 import time
 
 # 程序版本
-VERSION = "v4.12.3"
+VERSION = "v4.12.4"
 
 # 用于客户端解析协议 1.2
 RESULTS = \
@@ -690,6 +690,8 @@ ADVERTISEMENT = \
 
 2027 年就要到来了，TouchFish 开发组祝你新年快乐！
 
+TouchFish v5 已经推出！您可以在下面的相关产品目录中找到对应链接。
+
 相关产品目录：https://touchfish.xin/touchfish/
 无关产品目录：https://touchfish.us.ci/
 服务状态监控：https://status.ilovescratch.us.ci/status/default/
@@ -702,7 +704,6 @@ WEBPAGE_CONTENT = \
 """
 HTTP/1.1 405 Method Not Allowed
 Content-Type: text/html; charset=utf-8
-Connection: close
 
 <html>
 <head><meta name="color-scheme" content="light dark"><meta charset="utf-8"><title>警告 Warning</title></head>
@@ -715,12 +716,16 @@ Connection: close
 正确的访问方法是，使用 TouchFish v4 生态下任意兼容的 TouchFish v4 Client 登录 TouchFish v4 Server。
 欲了解更多有关 TouchFish 聊天室的信息，请访问 TouchFish 聊天室的产品目录：
 <a href="https://touchfish.xin/touchfish/">touchfish.xin/touchfish/</a>
+特别地，您可以在此处下载 TouchFish v4 LTS Latest 的 Python 源代码：
+<a href="https://touchfish.xin/touchfish/v4/LTS.py">touchfish.xin/touchfish/v4/LTS.py</a>
 
 Seemingly you are sending requests to TouchFish v4 Server via something like Web browsers.
 Such requests are HAZARDOUS to the server and will result in a BAN if you insist on this access method.
 To use the TouchFish v4 chatroom service correctly, you might need a dedicated TouchFish v4 Client.
 For more information, please visit our product contents:
 <a href="https://touchfish.xin/touchfish/">touchfish.xin/touchfish/</a>
+Or download TouchFish v4 LTS Latest (Python source code) here:
+<a href="https://touchfish.xin/touchfish/v4/LTS.py">touchfish.xin/touchfish/v4/LTS.py</a>
 </pre>
 </body>
 </html>
@@ -1532,7 +1537,7 @@ def do_config(arg, verbose=printc, by=-1):
 				if not confirm():
 					return
 				print("\033[0m\033[1;30m", end="", flush=True)
-				arg[1] = enter()			
+				arg[1] = enter()
 			if arg[0] == "ban.ip":
 				printc("该操作将【清空】原有的 IP 黑名单，请谨慎操作！")
 				if not confirm():
